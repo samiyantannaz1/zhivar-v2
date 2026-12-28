@@ -15,7 +15,7 @@
 //       description:
 //         "از باغ‌های سرسبز و عمارت‌های باشکوه تا فضاهای خاص و منحصربه‌فرد؛ ایران مقصدی برای خلق جشن‌هایی با هویت و زیبایی ماندگار است. ژیوار با شناخت سلیقه شما و ویژگی‌های هر مکان، فضایی هماهنگ با داستان مراسمتان طراحی می‌کند.",
 //       details: ["باغ‌ها و عمارت‌های منتخب", "مراسم سنتی و مدرن", "طراحی و اجرای اختصاصی"],
-//       image: "/images/destinations/iran.png",
+//       image: "/images/destinations/iran.webp",
 //       imageAlt: "مراسم عروسی لوکس در باغی ایرانی",
 //       reverse: false,
 //     },
@@ -26,7 +26,7 @@
 //       description:
 //         "ترکیه با ترکیبی از معماری تاریخی، چشم‌اندازهای ساحلی و فضاهای مجلل، انتخابی جذاب برای برگزاری مراسم مقصد است. از شکوه عمارت‌های استانبول در کنار بسفر تا حال‌وهوای آرام و مدیترانه‌ای ازمیر، هر شهر تجربه‌ای متفاوت پیش روی شما می‌گذارد.",
 //       details: ["عمارت‌ها و چشم‌انداز بسفر در استانبول", "فضاهای ساحلی و مدیترانه‌ای ازمیر", "هماهنگی کامل مراسم در ترکیه"],
-//       image: "/images/destinations/turkey.png",
+//       image: "/images/destinations/turkey.webp",
 //       imageAlt: "مراسم عروسی لوکس در کنار بسفر استانبول",
 //       reverse: true,
 //     },
@@ -37,7 +37,7 @@
 //       description:
 //         "قبرس شمالی با سواحل زیبا، ویلاهای خصوصی و چشم‌اندازهای چشم‌نواز دریا، فضایی متفاوت برای جشن‌هایی صمیمی و باشکوه فراهم می‌کند. مقصدی برای کسانی که به دنبال ترکیبی از آرامش، زیبایی و تجربه‌ای خاص هستند.",
 //       details: ["مراسم ساحلی و فضای باز", "ویلاها و هتل‌های منتخب", "جشن‌های خصوصی و اختصاصی"],
-//       image: "/images/destinations/north-cyprus.png",
+//       image: "/images/destinations/north-cyprus.webp",
 //       imageAlt: "مراسم عروسی ساحلی در قبرس شمالی",
 //       reverse: false,
 //     },
@@ -50,7 +50,7 @@
 //       description:
 //         "From lush gardens and grand historic mansions to distinctive private venues, Iran offers a beautiful setting for celebrations with character. Zhivar brings together your personal vision and the unique qualities of each location to create an occasion that feels truly yours.",
 //       details: ["Selected gardens and mansions", "Traditional and contemporary ceremonies", "Personalized event design and production"],
-//       image: "/images/destinations/iran.png",
+//       image: "/images/destinations/iran.webp",
 //       imageAlt: "Luxury wedding celebration in an Iranian garden",
 //       reverse: false,
 //     },
@@ -61,7 +61,7 @@
 //       description:
 //         "With its historic architecture, waterfront views and elegant venues, Türkiye offers an inspiring setting for destination celebrations. From the grandeur of Istanbul's Bosphorus mansions to the relaxed Mediterranean atmosphere of Izmir, each city brings its own character.",
 //       details: ["Bosphorus mansions and waterfront venues in Istanbul", "Coastal and Mediterranean settings in Izmir", "Complete event coordination across Türkiye"],
-//       image: "/images/destinations/turkey.png",
+//       image: "/images/destinations/turkey.webp",
 //       imageAlt: "Luxury wedding reception overlooking the Bosphorus",
 //       reverse: true,
 //     },
@@ -72,7 +72,7 @@
 //       description:
 //         "With beautiful coastlines, private villas and captivating sea views, Northern Cyprus offers a distinctive setting for intimate and elegant celebrations. A destination for those seeking a thoughtful balance of beauty, privacy and relaxation.",
 //       details: ["Seaside and outdoor celebrations", "Selected villas and hotels", "Private and bespoke occasions"],
-//       image: "/images/destinations/north-cyprus.png",
+//       image: "/images/destinations/north-cyprus.webp",
 //       imageAlt: "Luxury seaside wedding in Northern Cyprus",
 //       reverse: false,
 //     },
@@ -204,7 +204,7 @@
 //           <Reveal slideUp>
 //             <div className="group relative aspect-[5/4] overflow-hidden rounded-xl md:aspect-[4/3]">
 //               <img
-//                 src="/images/destinations/hero-consultation.png"
+//                 src="/images/destinations/hero-consultation.webp"
 //                 alt={isFa ? "گفت‌وگوی عروس و داماد با برگزارکننده مراسم" : "Bride and groom meeting their wedding planner"}
 //                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
 //               />
@@ -214,7 +214,7 @@
 //           <Reveal slideUp delay={120}>
 //             <div className="group relative aspect-[5/4] overflow-hidden rounded-xl md:aspect-[4/3]">
 //               <img
-//                 src="/images/destinations/hero-celebration.png"
+//                 src="/images/destinations/hero-celebration.webp"
 //                 alt={isFa ? "جشن و شادی عروس و داماد" : "A joyful wedding celebration"}
 //                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
 //               />
@@ -304,7 +304,7 @@
 //           <Reveal slideUp>
 //             <div className="group relative aspect-[4/3] overflow-hidden rounded-xl">
 //               <img
-//                 src="/images/destinations/event-design.png"
+//                 src="/images/destinations/event-design.webp"
 //                 alt={isFa ? "طراحی و چیدمان میز مراسم" : "Elegant wedding event design and styling"}
 //                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
 //               />
@@ -423,7 +423,7 @@
 //         <div className="relative mx-auto max-w-[1500px] overflow-hidden rounded-xl">
 //           <div className="relative aspect-[16/9] min-h-[340px] md:aspect-[21/8]">
 //             <img
-//               src="/images/destinations/closing.png"
+//               src="/images/destinations/closing.webp"
 //               alt={isFa ? "فضای باشکوه یک مراسم عروسی" : "An elegant wedding celebration"}
 //               className="absolute inset-0 h-full w-full object-cover"
 //             />
@@ -481,7 +481,7 @@ const destinations = {
       description:
         "از باغ‌های سرسبز و عمارت‌های باشکوه تا فضاهای خاص و منحصربه‌فرد؛ ایران مقصدی برای خلق جشن‌هایی با هویت و زیبایی ماندگار است. ژیوار با شناخت سلیقه شما و ویژگی‌های هر مکان، فضایی هماهنگ با داستان مراسمتان طراحی می‌کند.",
       details: ["باغ‌ها و عمارت‌های منتخب", "مراسم سنتی و مدرن", "طراحی و اجرای اختصاصی"],
-      image: "/images/destinations/iran.png",
+      image: "/images/destinations/iran.webp",
       imageAlt: "مراسم عروسی لوکس در باغی ایرانی",
       reverse: false,
     },
@@ -492,7 +492,7 @@ const destinations = {
       description:
         "ترکیه با ترکیبی از معماری تاریخی، چشم‌اندازهای ساحلی و فضاهای مجلل، انتخابی جذاب برای برگزاری مراسم مقصد است. از شکوه عمارت‌های استانبول در کنار بسفر تا حال‌وهوای آرام و مدیترانه‌ای ازمیر، هر شهر تجربه‌ای متفاوت پیش روی شما می‌گذارد.",
       details: ["عمارت‌ها و چشم‌انداز بسفر در استانبول", "فضاهای ساحلی و مدیترانه‌ای ازمیر", "هماهنگی کامل مراسم در ترکیه"],
-      image: "/images/destinations/turkey.png",
+      image: "/images/destinations/turkey.webp",
       imageAlt: "مراسم عروسی لوکس در کنار بسفر استانبول",
       reverse: true,
     },
@@ -503,7 +503,7 @@ const destinations = {
       description:
         "قبرس شمالی با سواحل زیبا، ویلاهای خصوصی و چشم‌اندازهای چشم‌نواز دریا، فضایی متفاوت برای جشن‌هایی صمیمی و باشکوه فراهم می‌کند. مقصدی برای کسانی که به دنبال ترکیبی از آرامش، زیبایی و تجربه‌ای خاص هستند.",
       details: ["مراسم ساحلی و فضای باز", "ویلاها و هتل‌های منتخب", "جشن‌های خصوصی و اختصاصی"],
-      image: "/images/destinations/north-cyprus.png",
+      image: "/images/destinations/north-cyprus.webp",
       imageAlt: "مراسم عروسی ساحلی در قبرس شمالی",
       reverse: false,
     },
@@ -516,7 +516,7 @@ const destinations = {
       description:
         "From lush gardens and grand historic mansions to distinctive private venues, Iran offers a beautiful setting for celebrations with character. Zhivar brings together your personal vision and the unique qualities of each location to create an occasion that feels truly yours.",
       details: ["Selected gardens and mansions", "Traditional and contemporary ceremonies", "Personalized event design and production"],
-      image: "/images/destinations/iran.png",
+      image: "/images/destinations/iran.webp",
       imageAlt: "Luxury wedding celebration in an Iranian garden",
       reverse: false,
     },
@@ -527,7 +527,7 @@ const destinations = {
       description:
         "With its historic architecture, waterfront views and elegant venues, Türkiye offers an inspiring setting for destination celebrations. From the grandeur of Istanbul's Bosphorus mansions to the relaxed Mediterranean atmosphere of Izmir, each city brings its own character.",
       details: ["Bosphorus mansions and waterfront venues in Istanbul", "Coastal and Mediterranean settings in Izmir", "Complete event coordination across Türkiye"],
-      image: "/images/destinations/turkey.png",
+      image: "/images/destinations/turkey.webp",
       imageAlt: "Luxury wedding reception overlooking the Bosphorus",
       reverse: true,
     },
@@ -538,7 +538,7 @@ const destinations = {
       description:
         "With beautiful coastlines, private villas and captivating sea views, Northern Cyprus offers a distinctive setting for intimate and elegant celebrations. A destination for those seeking a thoughtful balance of beauty, privacy and relaxation.",
       details: ["Seaside and outdoor celebrations", "Selected villas and hotels", "Private and bespoke occasions"],
-      image: "/images/destinations/north-cyprus.png",
+      image: "/images/destinations/north-cyprus.webp",
       imageAlt: "Luxury seaside wedding in Northern Cyprus",
       reverse: false,
     },
@@ -671,7 +671,7 @@ export default function DestinationsPage() {
           <Reveal slideUp>
             <div className="group relative aspect-[5/4] overflow-hidden rounded-xl md:aspect-[4/3]">
               <img
-                src="/images/destinations/hero-consultation.png"
+                src="/images/destinations/hero-consultation.webp"
                 alt={isFa ? "گفت‌وگوی عروس و داماد با برگزارکننده مراسم" : "Bride and groom meeting their wedding planner"}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
               />
@@ -681,7 +681,7 @@ export default function DestinationsPage() {
           <Reveal slideUp delay={120}>
             <div className="group relative aspect-[5/4] overflow-hidden rounded-xl md:aspect-[4/3]">
               <img
-                src="/images/destinations/hero-celebration.png"
+                src="/images/destinations/hero-celebration.webp"
                 alt={isFa ? "جشن و شادی عروس و داماد" : "A joyful wedding celebration"}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
               />
@@ -771,7 +771,7 @@ export default function DestinationsPage() {
           <Reveal slideUp>
             <div className="group relative aspect-[5/4] overflow-hidden rounded-xl md:aspect-[4/3]">
               <img
-                src="/images/destinations/event-design.png"
+                src="/images/destinations/event-design.webp"
                 alt={isFa ? "طراحی و چیدمان میز مراسم" : "Elegant wedding event design and styling"}
                 className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.035]"
               />
@@ -891,7 +891,7 @@ export default function DestinationsPage() {
     <div className="relative min-h-[480px] md:aspect-[21/8] md:min-h-0">
 
       <img
-        src="/images/destinations/closing.png"
+        src="/images/destinations/closing.webp"
         alt={isFa ? "فضای باشکوه یک مراسم عروسی" : "An elegant wedding celebration"}
         className="absolute inset-0 h-full w-full object-cover object-center"
       />

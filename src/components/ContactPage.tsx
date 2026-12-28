@@ -58,7 +58,7 @@ export default function ContactPage() {
   return (
     <main className="relative isolate min-h-[780px] overflow-hidden bg-[#f5eee4]">
       <Image
-        src={asset("/images/contact/contact-hero.png")}
+        src={asset("/images/contact/contact-hero.webp")}
         alt="Elegant luxury wedding reception venue"
         fill
         priority

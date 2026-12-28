@@ -8,13 +8,13 @@ import Photo from "./Photo";
 type Tone = 1 | 2 | 3 | 4 | 5;
 
 const SERVICE_IMAGES = [
-  "/images/services/Weddings & Persian Ceremonies.png",
-  "/images/services/Private Events & Celebrations.png",
-  "/images/services/Corporate Events.png",
-  "/images/services/Event Design & Decor.png",
-  "/images/services/Catering & Hospitality .png",
-  "/images/services/Entertainment & Music.png",
-  "/images/services/Planning & Coordination.png",
+  "/images/services/Weddings & Persian Ceremonies.webp",
+  "/images/services/Private Events & Celebrations.webp",
+  "/images/services/Corporate Events.webp",
+  "/images/services/Event Design & Decor.webp",
+  "/images/services/Catering & Hospitality .webp",
+  "/images/services/Entertainment & Music.webp",
+  "/images/services/Planning & Coordination.webp",
 ];
 
 export default function ServicesPage() {

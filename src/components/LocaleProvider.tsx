@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 
 import { createContext, useCallback, useContext, useEffect, useMemo, useState, type ReactNode } from "react";
 import { DICT, type Dict, type Locale } from "@/lib/content";
@@ -7,7 +7,7 @@ type Ctx = { locale: Locale; t: Dict; toggle: () => void };
 const LocaleContext = createContext<Ctx | null>(null);
 
 export function LocaleProvider({ children }: { children: ReactNode }) {
-  const [locale, setLocale] = useState<Locale>("fa");
+  const [locale, setLocale] = useState<Locale>("en");
 
   useEffect(() => {
     const saved = localStorage.getItem("zhivar-locale");
@@ -30,3 +30,4 @@ export function useLocale(): Ctx {
   if (!ctx) throw new Error("useLocale must be used inside LocaleProvider");
   return ctx;
 }
+
