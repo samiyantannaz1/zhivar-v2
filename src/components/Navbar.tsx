@@ -71,11 +71,11 @@ export default function Navbar() {
 return (
   <header
     dir="ltr"
-    className={`fixed inset-x-0 top-0 z-50 bg-[#d1ddcf]/45 px-[3vw] backdrop-blur-2xl transition-all duration-300 ${
-      scrolled
-        ? "shadow-[0_4px_24px_rgba(40,50,40,0.06)]"
-        : "shadow-none"
-    }`}
+  className={`fixed inset-x-0 top-0 z-50 bg-[#E0D8D2]/45 px-[3vw] backdrop-blur-2xl transition-all duration-300 ${
+  scrolled
+    ? "shadow-[0_4px_24px_rgba(40,50,40,0.06)]"
+    : "shadow-none"
+}`}
   >
       {/* Desktop Navbar */}
       <div className="hidden min-h-[88px] grid-cols-[1fr_auto_1fr] items-center gap-5 md:grid">
