@@ -1,4 +1,4 @@
-// 
+
 "use client";
 
 import Link from "next/link";
@@ -37,10 +37,20 @@ export default function Navbar() {
 
   useEffect(() => setOpen(false), [pathname]);
 
+  const isHome = pathname === "/";
+  const hidden = isHome && !scrolled && !open;
+  const big = isHome && !scrolled;
+  const glass = scrolled || open;
+
+  const fade = `transition-opacity duration-500 ${
+    hidden ? "pointer-events-none opacity-0" : "opacity-100"
+  }`;
+
   const link = (k: Key) => (
     <Link
       key={k}
       href={href(k)}
+      tabIndex={hidden ? -1 : 0}
       className={`whitespace-nowrap text-[12px] uppercase tracking-[0.16em] transition-colors hover:text-tan rtl:tracking-normal ${
         pathname === href(k) ? "text-tan" : "text-ink"
       }`}
@@ -56,6 +66,7 @@ export default function Navbar() {
     <button
       type="button"
       onClick={toggle}
+      tabIndex={hidden ? -1 : 0}
       className="flex shrink-0 items-center border border-blush px-2.5 py-1 text-[12px] transition-colors hover:bg-blush"
     >
       <span className={locale === "fa" ? "font-semibold text-tan" : "text-ink/60"}>
@@ -68,20 +79,23 @@ export default function Navbar() {
     </button>
   );
 
-return (
-  <header
-    dir="ltr"
-  className={`fixed inset-x-0 top-0 z-50 bg-[#E0D8D2]/45 px-[3vw] backdrop-blur-2xl transition-all duration-300 ${
-  scrolled
-    ? "shadow-[0_4px_24px_rgba(40,50,40,0.06)]"
-    : "shadow-none"
-}`}
-  >
-      {/* Desktop Navbar */}
-      <div className="hidden min-h-[88px] grid-cols-[1fr_auto_1fr] items-center gap-5 md:grid">
+  return (
+    <header
+      dir="ltr"
+      className={`fixed inset-x-0 top-0 z-50 px-[3vw] transition-all duration-500 ease-in-out ${
+        glass
+          ? "bg-[#E0D8D2]/45 py-5 shadow-[0_4px_24px_rgba(40,50,40,0.06)] backdrop-blur-2xl"
+          : `bg-transparent backdrop-blur-none ${
+              big ? "pb-16 pt-20 md:pb-20 md:pt-28" : "py-5"
+            }`
+      }`}
+    >
+      <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-5">
+        {/* Left menu */}
         <nav
           dir={locale === "fa" ? "rtl" : "ltr"}
-          className="flex items-center justify-around gap-5"
+          aria-hidden={hidden}
+          className={`hidden w-full items-center justify-around gap-5 md:flex ${fade}`}
         >
           {leftItems.map(link)}
         </nav>
@@ -89,45 +103,39 @@ return (
         {/* Center Logo */}
         <Link
           href="/"
-          className="col-start-2 flex flex-col items-center justify-center py-2 text-center text-ink"
+          className="col-start-2 text-center font-display leading-none text-ink"
         >
-          <span className="block whitespace-nowrap font-display text-[36px] leading-none tracking-[0.22em]">
+          <span
+          className={`block whitespace-nowrap tracking-[0.22em] transition-all duration-500 ${
+  big
+    ? "text-[48px] text-white md:text-[112px]"
+    : "text-[32px] text-ink md:text-[38px]"
+}`}
+          >
             ZHIVAR
           </span>
 
-          <small className="mt-1.5 block whitespace-nowrap font-display text-[9px] tracking-[0.24em]">
+          <small
+          className={`mt-2 block whitespace-nowrap tracking-[0.24em] transition-all duration-500 ${
+  big
+    ? "text-[12px] text-white md:text-[14px]"
+    : "text-[10px] text-ink md:text-[11px]"
+}`}
+          >
             LUXURY EVENT PLANNING
           </small>
         </Link>
 
-        <div className="flex items-center justify-end gap-5">
+        {/* Right menu and controls */}
+        <div className={`flex items-center justify-end gap-5 ${fade}`}>
           <nav
             dir={locale === "fa" ? "rtl" : "ltr"}
-            className="flex flex-1 items-center justify-around gap-5"
+            aria-hidden={hidden}
+            className="hidden w-full flex-1 items-center justify-around gap-5 md:flex"
           >
             {rightItems.map(link)}
           </nav>
 
-          {languageButton}
-        </div>
-      </div>
-
-      {/* Mobile Navbar */}
-      <div className="relative flex h-[68px] items-center justify-end md:hidden">
-        <Link
-          href="/"
-          className="absolute left-1/2 flex -translate-x-1/2 flex-col items-center text-ink"
-        >
-          <span className="whitespace-nowrap font-display text-[27px] leading-none tracking-[0.2em]">
-            ZHIVAR
-          </span>
-
-          <small className="mt-1 whitespace-nowrap font-display text-[7px] tracking-[0.2em]">
-            LUXURY EVENT PLANNING
-          </small>
-        </Link>
-
-        <div className="relative z-10 flex items-center gap-2">
           {languageButton}
 
           <button
@@ -135,7 +143,7 @@ return (
             aria-label="Menu"
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
-            className="px-1 text-2xl leading-none text-ink"
+            className="px-1 text-2xl leading-none text-ink md:hidden"
           >
             {open ? "×" : "≡"}
           </button>
@@ -144,7 +152,7 @@ return (
 
       {/* Mobile Menu */}
       {open && (
-        <nav className="mt-2 flex flex-col items-center gap-4 border-t border-ink/10 py-5 md:hidden">
+        <nav className="mt-4 flex flex-col items-center gap-4 border-t border-ink/10 py-5 md:hidden">
           {[...LEFT, ...RIGHT].map(link)}
         </nav>
       )}
