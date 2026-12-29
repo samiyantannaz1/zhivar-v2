@@ -1,5 +1,4 @@
-
-"use client";
+﻿"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -62,18 +61,28 @@ export default function Navbar() {
   const leftItems = locale === "fa" ? RIGHT : LEFT;
   const rightItems = locale === "fa" ? LEFT : RIGHT;
 
-  const languageButton = (
+  const languageButton = () => (
     <button
       type="button"
       onClick={toggle}
       tabIndex={hidden ? -1 : 0}
-      className="flex shrink-0 items-center border border-blush px-2.5 py-1 text-[12px] transition-colors hover:bg-blush"
+     className="flex shrink-0 items-center px-2.5 py-1 text-[12px] transition-colors"
     >
-      <span className={locale === "fa" ? "font-semibold text-tan" : "text-ink/60"}>
+      <span
+        className={
+          locale === "fa" ? "font-semibold text-tan" : "text-ink/60"
+        }
+      >
         FA
       </span>
+
       <span className="mx-2 h-4 w-px bg-ink/40" />
-      <span className={locale === "en" ? "font-semibold text-tan" : "text-ink/60"}>
+
+      <span
+        className={
+          locale === "en" ? "font-semibold text-tan" : "text-ink/60"
+        }
+      >
         EN
       </span>
     </button>
@@ -90,15 +99,21 @@ export default function Navbar() {
             }`
       }`}
     >
-      <div className="grid grid-cols-[1fr_auto_1fr] items-center gap-5">
-        {/* Left menu */}
-        <nav
-          dir={locale === "fa" ? "rtl" : "ltr"}
-          aria-hidden={hidden}
-          className={`hidden w-full items-center justify-around gap-5 md:flex ${fade}`}
-        >
-          {leftItems.map(link)}
-        </nav>
+      <div className="grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-0 md:gap-5">
+        {/* Left side: desktop navigation / mobile language */}
+        <div className="flex min-w-0 items-center justify-start">
+          <nav
+            dir={locale === "fa" ? "rtl" : "ltr"}
+            aria-hidden={hidden}
+            className={`hidden w-full items-center justify-around gap-5 md:flex ${fade}`}
+          >
+            {leftItems.map(link)}
+          </nav>
+
+          <div className={`md:hidden ${fade}`}>
+            {languageButton()}
+          </div>
+        </div>
 
         {/* Center Logo */}
         <Link
@@ -106,28 +121,30 @@ export default function Navbar() {
           className="col-start-2 text-center font-display leading-none text-ink"
         >
           <span
-          className={`block whitespace-nowrap tracking-[0.22em] transition-all duration-500 ${
-  big
-    ? "text-[48px] text-white md:text-[112px]"
-    : "text-[32px] text-ink md:text-[38px]"
-}`}
+            className={`block whitespace-nowrap tracking-[0.22em] transition-all duration-500 ${
+              big
+                ? "text-[48px] text-white md:text-[112px]"
+                : "text-[32px] text-ink md:text-[38px]"
+            }`}
           >
             JIVAR
           </span>
 
           <small
-          className={`mt-2 block whitespace-nowrap tracking-[0.24em] transition-all duration-500 ${
-  big
-    ? "text-[12px] text-white md:text-[14px]"
-    : "text-[10px] text-ink md:text-[11px]"
-}`}
+            className={`mt-2 block whitespace-nowrap tracking-[0.24em] transition-all duration-500 ${
+              big
+                ? "text-[12px] text-white md:text-[14px]"
+                : "text-[10px] text-ink md:text-[11px]"
+            }`}
           >
             LUXURY EVENT PLANNING
           </small>
         </Link>
 
-        {/* Right menu and controls */}
-        <div className={`flex items-center justify-end gap-5 ${fade}`}>
+        {/* Right side: desktop navigation / mobile menu */}
+        <div
+          className={`flex min-w-0 items-center justify-end gap-3 md:gap-5 ${fade}`}
+        >
           <nav
             dir={locale === "fa" ? "rtl" : "ltr"}
             aria-hidden={hidden}
@@ -136,13 +153,14 @@ export default function Navbar() {
             {rightItems.map(link)}
           </nav>
 
-          {languageButton}
+          <div className="hidden md:block">{languageButton()}</div>
 
           <button
             type="button"
             aria-label="Menu"
             aria-expanded={open}
             onClick={() => setOpen((o) => !o)}
+            tabIndex={hidden ? -1 : 0}
             className="px-1 text-2xl leading-none text-ink md:hidden"
           >
             {open ? "×" : "≡"}
