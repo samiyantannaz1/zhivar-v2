@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import { LocaleProvider } from "@/components/LocaleProvider";
 import Navbar from "@/components/Navbar";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
+import PageTransition from "@/components/PageTransition";
 import "./globals.css";
 
 
@@ -25,7 +26,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         <LocaleProvider>
           <Navbar />
-          <main>{children}</main>
+          <PageTransition>{children}</PageTransition>
           <Footer />
           <WhatsAppFloat />
           <BackToTop />

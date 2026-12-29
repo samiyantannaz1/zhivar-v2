@@ -1,5 +1,4 @@
 
-
 "use client";
 
 import type { ReactNode } from "react";
@@ -27,20 +26,22 @@ function Row({
   children: ReactNode;
 }) {
   return (
-    <section dir="ltr" className="grid min-h-[70vh] md:grid-cols-2">
-      <div
-        dir={dir}
-        className={`flex flex-col justify-center bg-cream px-[5vw] py-[10vh] ${
-          flip ? "md:order-2" : ""
-        }`}
-      >
-        {children}
-      </div>
+    <Reveal slideUp>
+      <section dir="ltr" className="grid min-h-[70vh] md:grid-cols-2">
+        <div
+          dir={dir}
+          className={`flex flex-col justify-center bg-cream px-[5vw] py-[10vh] ${
+            flip ? "md:order-2" : ""
+          }`}
+        >
+          {children}
+        </div>
 
-      <div className={flip ? "md:order-1" : ""}>
-        <Photo tone={tone} className="h-full min-h-[50vh] w-full" />
-      </div>
-    </section>
+        <div className={flip ? "md:order-1" : ""}>
+          <Photo tone={tone} className="h-full min-h-[50vh] w-full" />
+        </div>
+      </section>
+    </Reveal>
   );
 }
 
@@ -53,7 +54,9 @@ export default function AboutPage() {
     <>
       <PageHead label="01" title={a.title} text={a.tagline} />
 
-      <Photo tone={1} />
+      <Reveal slideUp>
+        <Photo tone={1} />
+      </Reveal>
 
       {/* Brand Story */}
       <Row tone={2} dir={dir}>
@@ -87,17 +90,19 @@ export default function AboutPage() {
 
       {/* Our Approach */}
       <section className="bg-gradient-to-br from-[#e8c9b4] via-taupe to-[#c9a9a0] px-[6vw] py-[12vh]">
-        <h2 className={`${h2} text-center`}>
-          {a.stepsTitle}
-        </h2>
+        <Reveal slideUp>
+          <h2 className={`${h2} text-center`}>
+            {a.stepsTitle}
+          </h2>
+        </Reveal>
 
         <div
           dir={dir}
           className="mx-auto mt-10 grid max-w-[1300px] gap-6 sm:grid-cols-2 lg:grid-cols-4"
         >
           {a.steps.map((step, index) => (
-           <Reveal key={step.title} slideUp delay={index * 150}>
-<div className="flex h-[280px] rounded-xl flex-col justify-between border border-white/50 bg-white/30 p-6 shadow-[0_10px_30px_rgba(58,51,48,0.12)] backdrop-blur-xl">
+            <Reveal key={step.title} slideUp delay={index * 150}>
+              <div className="flex h-[280px] flex-col justify-between rounded-xl border border-white/50 bg-white/30 p-6 shadow-[0_10px_30px_rgba(58,51,48,0.12)] backdrop-blur-xl">
                 <div className="flex items-start justify-between">
                   <span className="font-display text-3xl text-ink/80">
                     {`0${index + 1}`}
@@ -109,7 +114,7 @@ export default function AboutPage() {
                 </div>
 
                 <div>
-                 <h3 className="mb-2 font-display text-xl leading-relaxed">
+                  <h3 className="mb-2 font-display text-xl leading-relaxed">
                     {step.title}
                   </h3>
 
@@ -125,13 +130,15 @@ export default function AboutPage() {
 
       {/* Call to Action */}
       <section className="px-[6vw] py-[14vh] text-center">
-        <h2 className={h2}>{a.ctaTitle}</h2>
+        <Reveal slideUp>
+          <h2 className={h2}>{a.ctaTitle}</h2>
 
-        <p className="mb-10">{a.ctaText}</p>
+          <p className="mb-10">{a.ctaText}</p>
 
-        <Button href="/contact">
-          {t.cta} &gt;
-        </Button>
+          <Button href="/contact">
+            {t.cta} &gt;
+          </Button>
+        </Reveal>
       </section>
     </>
   );

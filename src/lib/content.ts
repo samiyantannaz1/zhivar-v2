@@ -1,4 +1,3 @@
-
 export type Locale = "fa" | "en";
 export type Section = "about" | "experiences" | "destinations" | "portfolio";
 
@@ -203,17 +202,17 @@ export const DICT: Record<Locale, Dict> = {
       text: "از طراحی و برنامه‌ریزی تا اجرا و پذیرایی؛ هر جزئیات با دقت و متناسب با سبک مراسم شما شکل می‌گیرد.",
       groups: [
         {
-          en: "Weddings & Persian Ceremonies",
-          title: "عروسی و مراسم ایرانی",
+          en: "Weddings, Engagements & Bale Boroon",
+          title: "عروسی، نامزدی و بله‌برون",
           items: [
             "طراحی و اجرای مراسم عقد و عروسی",
-            "برگزاری مراسم سنتی و مدرن",
-            "مدیریت و اجرای کامل جشن",
+            "برگزاری مراسم نامزدی و بله‌برون",
+            "مدیریت و اجرای کامل مراسم",
           ],
         },
         {
-          en: "Private Events & Celebrations",
-          title: "جشن‌های خصوصی و مناسبت‌ها",
+          en: "Birthdays & Private Parties",
+          title: "تولد، مهمانی و جشن‌های خصوصی",
           items: [
             "برگزاری جشن تولد و سالگرد",
             "مهمانی‌های خصوصی و خانوادگی",
@@ -221,12 +220,12 @@ export const DICT: Record<Locale, Dict> = {
           ],
         },
         {
-          en: "Corporate Events",
-          title: "رویدادهای سازمانی",
+          en: "Events",
+          title: "ایونت",
           items: [
-            "مراسم و گردهمایی‌های سازمانی",
-            "جشن‌ها و رویدادهای برندها",
-            "افتتاحیه‌ها و مناسبت‌های تجاری",
+            "طراحی و اجرای انواع ایونت",
+            "برگزاری رویدادها و گردهمایی‌ها",
+            "هماهنگی و مدیریت کامل مراحل اجرا",
           ],
         },
         {
@@ -426,30 +425,30 @@ export const DICT: Record<Locale, Dict> = {
       text: "From planning and design to production and hospitality, every detail is thoughtfully shaped around your celebration.",
       groups: [
         {
-          en: "Weddings & Persian Ceremonies",
-          title: "Weddings & Persian Ceremonies",
+          en: "Weddings, Engagements & Bale Boroon",
+          title: "Weddings, Engagements & Bale Boroon",
           items: [
-            "Full wedding and ceremony planning",
-            "Traditional and contemporary celebrations",
-            "Complete event production",
+            "Wedding and marriage ceremony planning",
+            "Engagement and Bale Boroon celebrations",
+            "Complete ceremony planning and production",
           ],
         },
         {
-          en: "Private Events & Celebrations",
-          title: "Private Events & Celebrations",
+          en: "Birthdays & Private Parties",
+          title: "Birthdays & Private Parties",
           items: [
             "Birthday and anniversary celebrations",
             "Private and family gatherings",
-            "Special occasions and intimate parties",
+            "Special occasions and private celebrations",
           ],
         },
         {
-          en: "Corporate Events",
-          title: "Corporate Events",
+          en: "Events",
+          title: "Events",
           items: [
-            "Corporate ceremonies and gatherings",
-            "Brand events and celebrations",
-            "Grand openings and business occasions",
+            "Event concept, planning and production",
+            "Event gatherings and special occasions",
+            "Full coordination and on-site management",
           ],
         },
         {

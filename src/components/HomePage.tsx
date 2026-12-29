@@ -1,10 +1,11 @@
-
+﻿
 "use client";
 
 import { SECTIONS } from "@/lib/content";
 import HomeHero from "./HomeHero";
 import IntroBand from "./IntroBand";
 import PortfolioGallery from "./PortfolioGallery";
+import Reveal from "./Reveal";
 import SplitSection from "./SplitSection";
 
 export default function HomePage() {
@@ -14,19 +15,21 @@ export default function HomePage() {
       <HomeHero />
 
       {/* Intro Section */}
-      <IntroBand />
+      <Reveal slideUp>
+        <IntroBand />
+      </Reveal>
 
       {/* Main Sections */}
       {SECTIONS.slice(0, 3).map((id, i) => (
-        <SplitSection
-          key={id}
-          id={id}
-          index={i}
-        />
+        <Reveal key={id} slideUp>
+          <SplitSection id={id} index={i} />
+        </Reveal>
       ))}
 
       {/* Portfolio Stories Gallery */}
-      <PortfolioGallery />
+      <Reveal slideUp>
+        <PortfolioGallery />
+      </Reveal>
     </>
   );
 }
