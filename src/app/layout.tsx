@@ -14,8 +14,8 @@ const sans = Mulish({ subsets: ["latin"], variable: "--font-sans" });
 const fa = Vazirmatn({ subsets: ["arabic", "latin"], variable: "--font-fa" });
 
 export const metadata: Metadata = {
-  title: "ZHIVAR — Luxury Wedding & Event Planning | ژیوار",
-  description: "Luxury wedding and event planning in Iran, Türkiye and Northern Cyprus. تشریفات لوکس عروسی و مراسم ژیوار.",
+  title: "JIVAR — Luxury Wedding & Event Planning",
+  description: "Luxury wedding and event planning in Iran, Turkiye and Northern Cyprus.",
 };
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
 
@@ -34,3 +34,4 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     </html>
   );
 }
+

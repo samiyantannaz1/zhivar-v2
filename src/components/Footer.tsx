@@ -79,7 +79,7 @@ export default function Footer() {
           {/* Brand */}
           <Link href="/" className="order-first flex flex-col items-center md:order-none">
             <span className="font-display text-[42px] tracking-[0.22em] text-ink md:text-[50px]">
-              ZHIVAR
+              JIVAR
             </span>
 
             <span className="mt-1 text-[9px] tracking-[0.32em] text-tan">
@@ -146,7 +146,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="flex flex-col items-center justify-between gap-3 text-center text-[11px] text-ink/50 md:flex-row">
           <p dir="ltr">
-            © {new Date().getFullYear()} ZHIVAR. All Rights Reserved.
+            © {new Date().getFullYear()} JIVAR. All Rights Reserved.
           </p>
 
           <p dir="ltr" className="tracking-wide">

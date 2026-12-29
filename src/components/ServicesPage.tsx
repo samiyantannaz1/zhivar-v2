@@ -100,7 +100,7 @@ export default function ServicesPage() {
                   className="flex flex-col justify-center border-t border-blush/50 py-12 md:border-s md:border-t-0 md:ps-8"
                 >
                   <p className="mb-5 text-xs tracking-[0.25em] text-tan rtl:tracking-normal">
-                    {locale === "fa" ? "ژیوار" : "ZHIVAR — LET’S BEGIN"}
+                    {locale === "fa" ? "ژیوار" : "JIVAR — LET’S BEGIN"}
                   </p>
 
                   <h2 className="mb-5 font-display text-[clamp(25px,2.8vw,36px)] font-normal leading-relaxed">

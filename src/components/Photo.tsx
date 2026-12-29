@@ -28,7 +28,7 @@
 // export default function Photo({
 //   tone = 1,
 //   src,
-//   alt = "Zhivar",
+//   alt = "Jivar",
 //  className = "h-screen min-h-screen w-full",
 // }: Props) {
 //   const imageSrc = src ?? HOME_IMAGES[tone];
@@ -83,7 +83,7 @@ type Props = {
 export default function Photo({
   tone = 1,
   src,
-  alt = "Zhivar",
+  alt = "Jivar",
   className = "aspect-[16/9] w-full md:aspect-auto md:h-screen md:min-h-screen",
 }: Props) {
   const imageSrc = src ?? HOME_IMAGES[tone];

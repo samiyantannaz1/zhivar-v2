@@ -11,28 +11,28 @@
 // const photos = {
 //   a: {
 //     src: "/images/home/home-gallery-01.webp",
-//     alt: "Zhivar wedding gallery 1",
+//     alt: "Jivar wedding gallery 1",
 //   },
 //   b: {
 //     src: "/images/home/home-gallery-02.webp",
-//     alt: "Zhivar wedding gallery 2",
+//     alt: "Jivar wedding gallery 2",
 //   },
 
 //   c: {
 //     src: "/images/home/home-gallery-03.webp",
-//     alt: "Zhivar wedding gallery 3",
+//     alt: "Jivar wedding gallery 3",
 //   },
 //   d: {
 //     src: "/images/home/home-gallery-04.webp",
-//     alt: "Zhivar wedding gallery 4",
+//     alt: "Jivar wedding gallery 4",
 //   },
 //   e: {
 //     src: "/images/home/home-gallery-05.webp",
-//     alt: "Zhivar wedding gallery 5",
+//     alt: "Jivar wedding gallery 5",
 //   },
 //   f: {
 //     src: "/images/home/home-gallery-06.webp",
-//     alt: "Zhivar wedding gallery 6",
+//     alt: "Jivar wedding gallery 6",
 //   },
 // };
 
@@ -133,27 +133,27 @@ import { asset } from "@/lib/asset";
 const photos = {
   a: {
     src: "/images/home/home-gallery-01.webp",
-    alt: "Zhivar wedding gallery 1",
+    alt: "Jivar wedding gallery 1",
   },
   b: {
     src: "/images/home/home-gallery-02.webp",
-    alt: "Zhivar wedding gallery 2",
+    alt: "Jivar wedding gallery 2",
   },
   c: {
     src: "/images/home/home-gallery-03.webp",
-    alt: "Zhivar wedding gallery 3",
+    alt: "Jivar wedding gallery 3",
   },
   d: {
     src: "/images/home/home-gallery-04.webp",
-    alt: "Zhivar wedding gallery 4",
+    alt: "Jivar wedding gallery 4",
   },
   e: {
     src: "/images/home/home-gallery-05.webp",
-    alt: "Zhivar wedding gallery 5",
+    alt: "Jivar wedding gallery 5",
   },
   f: {
     src: "/images/home/home-gallery-06.webp",
-    alt: "Zhivar wedding gallery 6",
+    alt: "Jivar wedding gallery 6",
   },
 };
 

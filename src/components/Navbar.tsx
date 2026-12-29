@@ -112,7 +112,7 @@ export default function Navbar() {
     : "text-[32px] text-ink md:text-[38px]"
 }`}
           >
-            ZHIVAR
+            JIVAR
           </span>
 
           <small

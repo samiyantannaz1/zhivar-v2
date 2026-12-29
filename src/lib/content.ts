@@ -333,18 +333,18 @@ export const DICT: Record<Locale, Dict> = {
     l2: "Considered Gatherings",
     pt: "Stories we’ve told",
     qh: "Visionary",
-    q: "Zhivar is one of the most visionary and detail-obsessed planners we’ve had the pleasure of working with.",
+    q: "Jivar is one of the most visionary and detail-obsessed planners we’ve had the pleasure of working with.",
     qn: "Client Name",
     pb: "View Portfolio",
 
     sec: {
       about: {
-        title: "About Zhivar",
-        text: "With a thoughtful approach to detail and an understanding of what makes each moment meaningful, Zhivar turns celebrations into lasting experiences.",
+        title: "About Jivar",
+        text: "With a thoughtful approach to detail and an understanding of what makes each moment meaningful, Jivar turns celebrations into lasting experiences.",
         words: ["Celebration", "Life"],
         cards: [
           {
-            title: "The Zhivar Approach",
+            title: "The Jivar Approach",
             text: "We believe every celebration should reflect the story and identity of its host.",
           },
           {
@@ -422,7 +422,7 @@ export const DICT: Record<Locale, Dict> = {
     },
 
     services: {
-      title: "Zhivar Services",
+      title: "Jivar Services",
       text: "From planning and design to production and hospitality, every detail is thoughtfully shaped around your celebration.",
       groups: [
         {
@@ -492,17 +492,17 @@ export const DICT: Record<Locale, Dict> = {
     },
 
     about: {
-      title: "About Zhivar",
+      title: "About Jivar",
       tagline: "Every celebration, a new story",
       storyTitle: "Our Story",
       storyText: [
-        "Zhivar was founded in 2014 (1393) with a different perspective on celebrations: the belief that every occasion should reflect the story, taste and individuality of its host.",
-        "Zhivar is a Kurdish word meaning “life” and “a new life” — a concept that gives meaning to every new beginning and every lasting memory.",
+        "Jivar was founded in 2014 (1393) with a different perspective on celebrations: the belief that every occasion should reflect the story, taste and individuality of its host.",
+        "Jivar is a Kurdish word meaning “life” and “a new life” — a concept that gives meaning to every new beginning and every lasting memory.",
         "We see each celebration as its own story, shaped around the people behind it. By understanding your vision and personal style, we create an experience that feels distinctly yours.",
       ],
-      meaning: "ZHIVAR",
+      meaning: "JIVAR",
       meaningSub: "Life · A new life",
-      quote: "With Zhivar, you take a memory home.",
+      quote: "With Jivar, you take a memory home.",
       quoteSub: "A celebration is measured not only by what is seen, but by the feeling that remains long after it ends.",
 
       stepsTitle: "By your side from the first conversation to the final moment",

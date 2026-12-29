@@ -42,7 +42,7 @@ export default function HomeHero() {
         >
           <Image
             src={asset(src)}
-            alt={`Zhivar luxury events - ${index + 1}`}
+            alt={`Jivar luxury events - ${index + 1}`}
             fill
             priority={index === 0}
             sizes="100vw"
@@ -136,7 +136,7 @@ export default function HomeHero() {
 //         >
 //           <Image
 //             src={asset(src)}
-//             alt={`Zhivar luxury events - ${index + 1}`}
+//             alt={`Jivar luxury events - ${index + 1}`}
 //             fill
 //             priority={index === 0}
 //             sizes="100vw"

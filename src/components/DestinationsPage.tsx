@@ -1,4 +1,4 @@
-﻿
+
 "use client";
 
 import { useState } from "react";
@@ -49,7 +49,7 @@ const destinations = {
       title: "Celebrations Rooted in Heritage",
       subtitle: "IRAN",
       description:
-        "From lush gardens and grand historic mansions to distinctive private venues, Iran offers a beautiful setting for celebrations with character. Zhivar brings together your personal vision and the unique qualities of each location to create an occasion that feels truly yours.",
+        "From lush gardens and grand historic mansions to distinctive private venues, Iran offers a beautiful setting for celebrations with character. Jivar brings together your personal vision and the unique qualities of each location to create an occasion that feels truly yours.",
       details: ["Selected gardens and mansions", "Traditional and contemporary ceremonies", "Personalized event design and production"],
       image: "/images/destinations/iran.webp",
       imageAlt: "Luxury wedding celebration in an Iranian garden",
@@ -107,10 +107,10 @@ const faq = {
     {
       question: "Can we plan our celebration remotely?",
       answer:
-        "Yes. Much of the planning and coordination can take place remotely through online consultations. Zhivar keeps you informed and involved throughout the process.",
+        "Yes. Much of the planning and coordination can take place remotely through online consultations. Jivar keeps you informed and involved throughout the process.",
     },
     {
-      question: "Can Zhivar help us choose a venue?",
+      question: "Can Jivar help us choose a venue?",
       answer:
         "Yes. We review suitable venues based on your celebration style, guest count and budget, and help coordinate the selection process.",
     },
@@ -228,7 +228,7 @@ export default function DestinationsPage() {
           <p className="mx-auto mt-9 max-w-3xl text-center text-sm leading-9 text-ink/70 md:text-base">
             {isFa
               ? "از باغ‌های اصیل ایران تا چشم‌اندازهای مدیترانه‌ای؛ ژیوار در انتخاب مقصد، طراحی و اجرای مراسمی همراه شماست که بازتابی از داستان و سلیقه شما باشد."
-              : "From the gardens of Iran to Mediterranean horizons, Zhivar brings together destination, design and thoughtful planning to create a celebration that reflects your story."}
+              : "From the gardens of Iran to Mediterranean horizons, Jivar brings together destination, design and thoughtful planning to create a celebration that reflects your story."}
           </p>
         </Reveal>
       </section>
@@ -316,7 +316,7 @@ export default function DestinationsPage() {
           <Reveal slideUp delay={100}>
             <div className="text-center md:text-start">
               <p className="mb-5 text-[10px] tracking-[0.3em] text-tan md:text-xs">
-                {isFa ? "فراتر از انتخاب مقصد" : "THE ZHIVAR EXPERIENCE"}
+                {isFa ? "فراتر از انتخاب مقصد" : "THE JIVAR EXPERIENCE"}
               </p>
 
               <h2 className="mb-6 font-display text-3xl font-normal leading-relaxed md:text-4xl lg:text-5xl">
@@ -330,7 +330,7 @@ export default function DestinationsPage() {
               <p className="mb-9 text-sm leading-9 text-ink/70 md:text-base">
                 {isFa
                   ? "انتخاب مقصد تنها آغاز مسیر است. از نخستین ایده تا آخرین لحظه مراسم، ژیوار جزئیات را در کنار هم قرار می‌دهد تا تجربه‌ای هماهنگ، زیبا و متناسب با خواسته شما شکل بگیرد."
-                  : "Choosing a destination is only the beginning. From the first idea to the final moment, Zhivar brings every detail together to create a thoughtful and seamless celebration."}
+                  : "Choosing a destination is only the beginning. From the first idea to the final moment, Jivar brings every detail together to create a thoughtful and seamless celebration."}
               </p>
 
               <div className="grid grid-cols-1 gap-x-8 gap-y-7 text-start sm:grid-cols-2">

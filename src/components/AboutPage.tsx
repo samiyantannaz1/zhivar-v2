@@ -104,7 +104,7 @@ export default function AboutPage() {
                   </span>
 
                   <span className="font-display text-[11px] tracking-[0.3em]">
-                    ZHIVAR
+                    JIVAR
                   </span>
                 </div>
 

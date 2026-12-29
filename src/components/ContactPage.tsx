@@ -80,7 +80,7 @@ export default function ContactPage() {
         <section className="w-full max-w-[470px]">
           <div className="mb-8">
             <span className="mb-4 block text-[11px] tracking-[0.35em] text-[#a88969]">
-              ZHIVAR EVENTS
+              JIVAR EVENTS
             </span>
 
             <h1 className="mb-4 font-serif text-4xl font-light leading-tight text-[#55473b] md:text-5xl">
