@@ -16,7 +16,9 @@ export default function BackToTop() {
       type="button"
       aria-label="Back to top"
       onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-      className={`fixed bottom-5 left-5 z-40 grid h-12 w-12 place-items-center border-2 border-blush bg-cream/90 text-xl transition duration-500 hover:bg-blush ${show ? "opacity-100" : "pointer-events-none opacity-0"}`}
+      className={`fixed bottom-5 left-5 z-40 grid h-12 w-12 place-items-center bg-transparent text-2xl text-ink transition duration-500 hover:text-tan ${
+  show ? "opacity-100" : "pointer-events-none opacity-0"
+}`}
     >
       ↑
     </button>

@@ -17,7 +17,8 @@ export default function SplitSection({ id, index }: { id: Section; index: number
   return (
     <>
       <section dir="ltr" className="grid min-h-[82vh] md:grid-cols-2">
-        <div className={`flex flex-col items-center justify-center bg-taupe px-[4vw] py-[8vh] text-center ${flip ? "md:order-2" : ""}`}>
+        {/* <div className={`flex flex-col items-center justify-center bg-taupe px-[4vw] py-[8vh] text-center ${flip ? "md:order-2" : ""}`}> */}
+        <div className={`hidden flex-col items-center justify-center bg-taupe px-[4vw] py-[8vh] text-center md:flex ${flip ? "md:order-2" : ""}`}>
           <span className="font-display text-[clamp(80px,11vw,160px)] leading-none tracking-[0.12em] text-accent">{`0${index + 1}`}</span>
           <i className="my-7 block h-0.5 w-36 bg-accent" />
           <span className={word}>{s.words[0]}</span>
